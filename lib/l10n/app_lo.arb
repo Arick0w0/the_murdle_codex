@@ -1,0 +1,16 @@
+{
+  "appTitle": "ຄະດີຄາດຕະກໍາຂອງຂ້ອຍ",
+  "decoderTab": "ຖອດລະຫັດ",
+  "historyTab": "ປະຫວັດ",
+  "atbash": "ແອັດແບັດ",
+  "caesar": "ຊີຊາ",
+  "caseNo": "ໝາຍເລກຄະດີ:",
+  "encryptedNote": "ບັນທຶກທີ່ເຂົ້າລະຫັດ:",
+  "decipherClue": "ຖອດລະຫັດເບາະແສ",
+  "decodedTranscript": "ຜົນການຖອດລະຫັດ:",
+  "waitingForInput": "[ລໍຖ້າການປ້ອນຂໍ້ມູນ...]",
+  "typeSecretMessage": "ພິມຂໍ້ຄວາມລັບຢູ່ນີ້...",
+  "language": "ພາສາ",
+  "anagramTab": "ສັບປ່ຽນຕົວອັກສອນ",
+  "clearEvidence": "ລຶບຫຼັກຖານ"
+}

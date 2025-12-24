@@ -1,0 +1,16 @@
+{
+  "appTitle": "My Murdur",
+  "decoderTab": "Decoder",
+  "historyTab": "History",
+  "atbash": "ATBASH",
+  "caesar": "CAESAR",
+  "caseNo": "CASE NO:",
+  "encryptedNote": "ENCRYPTED NOTE:",
+  "decipherClue": "DECIPHER CLUE",
+  "decodedTranscript": "DECODED TRANSCRIPT:",
+  "waitingForInput": "[WAITING FOR INPUT...]",
+  "typeSecretMessage": "Type the secret message here...",
+  "language": "Language",
+  "anagramTab": "Anagram",
+  "clearEvidence": "Clear Evidence"
+}

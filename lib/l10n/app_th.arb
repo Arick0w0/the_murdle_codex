@@ -1,0 +1,16 @@
+{
+  "appTitle": "คดีฆาตกรรมของฉัน",
+  "decoderTab": "ถอดรหัส",
+  "historyTab": "ประวัติ",
+  "atbash": "แอทแบช",
+  "caesar": "ซีซาร์",
+  "caseNo": "หมายเลขคดี:",
+  "encryptedNote": "บันทึกที่เข้ารหัส:",
+  "decipherClue": "ถอดรหัสเบาะแส",
+  "decodedTranscript": "ผลลัพธ์การถอดรหัส:",
+  "waitingForInput": "[รอการป้อนข้อมูล...]",
+  "typeSecretMessage": "พิมพ์ข้อความลับที่นี่...",
+  "language": "ภาษา",
+  "anagramTab": "สลับอักษร",
+  "clearEvidence": "ล้างหลักฐาน"
+}
